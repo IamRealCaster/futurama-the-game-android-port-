@@ -2,13 +2,13 @@
 native android app based on the xbox version
 
 ## Features
-Optional Cheats Menu – Enable cheats whenever you want.
+Optional Cheats Menu: Enable cheats whenever you want.
 
-Custom Touch Layout – Edit and customize your on-screen controls.
+Custom Touch Layout: Edit and customize your on-screen controls.
 
-Controller Support (BETA) – Experimental Bluetooth controller support.
+Controller Support (BETA) Experimental Bluetooth controller support.
 
-Save System – Save your game progress and load your save files.
+Save System: Save your game progress and load your save files.
 
 ## Status
 Currently a work in progress (WIP). More features and improvements are coming!
